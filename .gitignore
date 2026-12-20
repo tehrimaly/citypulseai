@@ -3,4 +3,6 @@ __pycache__/
 *.pyc
 venv/
 reports.db
+.streamlit/secrets.toml.streamlit/secrets.toml
+reports.db
 .streamlit/secrets.toml
