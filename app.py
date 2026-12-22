@@ -157,7 +157,7 @@ st.sidebar.caption("Sample reports are SIMULATED data. AI output is advisory onl
 
 if role == "Official":
     pin = st.sidebar.text_input("Official PIN", type="password")
-    if pin != st.secrets.get("OFFICIAL_PIN", "1234"):
+    if pin != st.secrets.get("OFFICIAL_PIN"):
         hero("Official dashboard. Enter the PIN in the sidebar to continue.", ["PIN protected"], 30)
         st.stop()
 
