@@ -162,10 +162,16 @@ role = st.sidebar.radio("I am a", ["Citizen", "Official"])
 st.sidebar.caption("Sample reports are SIMULATED data. AI output is advisory only.")
 
 if role == "Official":
-    pin = st.sidebar.text_input("Official PIN", type="password")
-    real_pin = str(secret("OFFICIAL_PIN", ""))
-    if not real_pin or pin != real_pin:
-        hero("Official dashboard. Enter the PIN in the sidebar to continue.", ["PIN protected"], 30)
+    real_pin = str(secret("OFFICIAL_PIN", "")).strip()
+    pin = st.text_input("Official PIN", type="password").strip()
+    if not real_pin:
+        st.error("OFFICIAL_PIN is missing from Secrets")
+        st.stop()
+    if pin != real_pin:
+        if pin:
+            st.error("Wrong PIN")
+        else:
+            st.info("Type the PIN and press Enter")
         st.stop()
 
 # citizen page
