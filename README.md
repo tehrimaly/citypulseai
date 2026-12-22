@@ -17,7 +17,8 @@ Potholes are difficult to track and prioritize. Citizens lack a simple reporting
 6. PIN protected dashboard with priority list, map and status updates.
 
 ## Architecture
-![Architecture](architecture.png)
+![Uploading architecture.png…]()
+
 
 ## Technical design
 
